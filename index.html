@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PizzaShop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <a href="./index.html" class="logo">pizzashop</a>
+
+        <nav class="header-nav">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="#home" class="nav-link nav-link-active">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#menu" class="nav-link">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a href="#events" class="nav-link">Events</a>
+            </li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link">About us</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="login-btn">Log in</button>
+          <button type="button" class="cart-btn" aria-label="Cart">
+            <img
+              src="./images/cart.svg"
+              alt="Cart"
+              width="30"
+              height="30"
+            />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <h1 class="hero-title">The Fastest Pizza Delivery</h1>
+
+            <p class="hero-desc">
+              We will deliver juicy pizza for your family in 30 minutes, if the
+              courier is late -
+              <span class="hero-desc-accent">pizza is free!</span>
+            </p>
+
+            <div class="hero-video">
+              <p class="hero-video-label">Cooking process:</p>
+              <div class="hero-video-preview">
+                <img
+                  src="./images/cooking-preview.png"
+                  alt="Pizza cooking process"
+                  class="hero-video-img"
+                  width="272"
+                  height="193"
+                />
+                <button
+                  type="button"
+                  class="hero-play-btn"
+                  aria-label="Watch cooking process"
+                >
+                  <svg
+                    class="hero-play-icon"
+                    width="32"
+                    height="32"
+                    viewBox="0 0 22 22"
+                    fill="none"
+                  >
+                    <defs>
+                      <linearGradient
+                        id="play-grad"
+                        x1="0"
+                        y1="0"
+                        x2="24"
+                        y2="24"
+                        gradientUnits="userSpaceOnUse"
+                      >
+                        <stop offset="0%" stop-color="#FF6432" />
+                        <stop offset="100%" stop-color="#FFA228" />
+                      </linearGradient>
+                    </defs>
+                    <path
+                      d="M7 4.5L19.5 12L7 19.5V4.5Z"
+                      stroke="url(#play-grad)"
+                      stroke-width="2.5"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#order" class="hero-btn-order">To order</a>
+              <a href="#menu" class="hero-btn-menu">Pizza-Menu</a>
+            </div>
+            <img
+              src="./images/arrow-top.svg"
+              alt=""
+              aria-hidden="true"
+              class="hero-arrow-top"
+            />
+            <img
+              src="./images/arrow-bottom.svg"
+              alt=""
+              aria-hidden="true"
+              class="hero-arrow-bottom"
+            />
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="./images/hero-pizza.png"
+              alt="Fresh hot pizza with sauces"
+              class="hero-img"
+              width="456"
+              height="684"
+            />
+            <img
+              src="./images/pizza-slice.png"
+              alt=""
+              aria-hidden="true"
+              class="hero-decor-pizza"
+            />
+            <img
+              src="./images/fries.png"
+              alt=""
+              aria-hidden="true"
+              class="hero-decor-fries"
+            />
+          </div>
+          </div>
+        </div>
+      </section>
+      
+      <section class="menu" id="menu">
+        <div class="container">
+          <h2 class="menu-title">Menu</h2>
+
+          <ul class="menu-filters">
+            <li>
+              <button
+                type="button"
+                class="menu-filter-btn menu-filter-btn-active"
+              >
+                Show All
+              </button>
+            </li>
+            <li>
+              <button type="button" class="menu-filter-btn">Meat</button>
+            </li>
+            <li>
+              <button type="button" class="menu-filter-btn">Vegetarian</button>
+            </li>
+            <li>
+              <button type="button" class="menu-filter-btn">
+                Sea products
+              </button>
+            </li>
+            <li>
+              <button type="button" class="menu-filter-btn">Mushroom</button>
+            </li>
+          </ul>
+
+          <ul class="menu-grid">
+            <li class="pizza-card">
+              <img
+                src="./images/pizza-italian.png"
+                alt="Italian pizza"
+                class="pizza-img"
+                width="159"
+                height="157"
+              />
+              <h3 class="pizza-title">Italian</h3>
+              <p class="pizza-desc">
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <div class="pizza-sizes">
+                <button type="button" class="pizza-size-btn">22</button>
+                <button
+                  type="button"
+                  class="pizza-size-btn pizza-size-btn-active"
+                >
+                  28
+                </button>
+                <button type="button" class="pizza-size-btn">33</button>
+              </div>
+              <button type="button" class="pizza-ingredients-btn">
+                <span class="pizza-ingredients-text">+ Ingridients</span>
+              </button>
+              <div class="pizza-buy-row">
+                <p class="pizza-price">8,35<sup>$</sup></p>
+                <div class="pizza-counter">
+                  <button
+                    type="button"
+                    class="pizza-qty-btn"
+                    aria-label="Decrease quantity"
+                  >
+                    -
+                  </button>
+                  <span class="pizza-qty-value">1</span>
+                  <button
+                    type="button"
+                    class="pizza-qty-btn pizza-qty-btn-plus"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+              <button type="button" class="pizza-order-btn">Order Now</button>
+            </li>
+
+            <li class="pizza-card">
+              <img
+                src="./images/pizza-venecia.png"
+                alt="Venecia pizza"
+                class="pizza-img"
+                width="159"
+                height="157"
+              />
+              <h3 class="pizza-title">Venecia</h3>
+              <p class="pizza-desc">
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <div class="pizza-sizes">
+                <button type="button" class="pizza-size-btn">22</button>
+                <button
+                  type="button"
+                  class="pizza-size-btn pizza-size-btn-active"
+                >
+                  28
+                </button>
+                <button type="button" class="pizza-size-btn">33</button>
+              </div>
+              <button type="button" class="pizza-ingredients-btn">
+                <span class="pizza-ingredients-text">+ Ingridients</span>
+              </button>
+              <div class="pizza-buy-row">
+                <p class="pizza-price">7,35<sup>$</sup></p>
+                <div class="pizza-counter">
+                  <button
+                    type="button"
+                    class="pizza-qty-btn"
+                    aria-label="Decrease quantity"
+                  >
+                    -
+                  </button>
+                  <span class="pizza-qty-value">1</span>
+                  <button
+                    type="button"
+                    class="pizza-qty-btn pizza-qty-btn-plus"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+              <button type="button" class="pizza-order-btn">Order Now</button>
+            </li>
+
+            <li class="pizza-card">
+              <img
+                src="./images/pizza-meat.png"
+                alt="Meat pizza"
+                class="pizza-img"
+                width="159"
+                height="157"
+              />
+              <h3 class="pizza-title">Meat</h3>
+              <p class="pizza-desc">
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <div class="pizza-sizes">
+                <button type="button" class="pizza-size-btn">22</button>
+                <button
+                  type="button"
+                  class="pizza-size-btn pizza-size-btn-active"
+                >
+                  28
+                </button>
+                <button type="button" class="pizza-size-btn">33</button>
+              </div>
+              <button type="button" class="pizza-ingredients-btn">
+                <span class="pizza-ingredients-text">+ Ingridients</span>
+              </button>
+              <div class="pizza-buy-row">
+                <p class="pizza-price">9,35<sup>$</sup></p>
+                <div class="pizza-counter">
+                  <button
+                    type="button"
+                    class="pizza-qty-btn"
+                    aria-label="Decrease quantity"
+                  >
+                    -
+                  </button>
+                  <span class="pizza-qty-value">1</span>
+                  <button
+                    type="button"
+                    class="pizza-qty-btn pizza-qty-btn-plus"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+              <button type="button" class="pizza-order-btn">Order Now</button>
+            </li>
+
+            <li class="pizza-card">
+              <img
+                src="./images/pizza-cheese.png"
+                alt="Cheese pizza"
+                class="pizza-img"
+                width="159"
+                height="157"
+              />
+              <h3 class="pizza-title">Cheese</h3>
+              <p class="pizza-desc">
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <div class="pizza-sizes">
+                <button type="button" class="pizza-size-btn">22</button>
+                <button
+                  type="button"
+                  class="pizza-size-btn pizza-size-btn-active"
+                >
+                  28
+                </button>
+                <button type="button" class="pizza-size-btn">33</button>
+              </div>
+              <button type="button" class="pizza-ingredients-btn">
+                <span class="pizza-ingredients-text">+ Ingridients</span>
+              </button>
+              <div class="pizza-buy-row">
+                <p class="pizza-price">8,35<sup>$</sup></p>
+                <div class="pizza-counter">
+                  <button
+                    type="button"
+                    class="pizza-qty-btn"
+                    aria-label="Decrease quantity"
+                  >
+                    -
+                  </button>
+                  <span class="pizza-qty-value">1</span>
+                  <button
+                    type="button"
+                    class="pizza-qty-btn pizza-qty-btn-plus"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+              <button type="button" class="pizza-order-btn">Order Now</button>
+            </li>
+          </ul>
+
+          <div class="menu-banner">
+            <img
+              src="./images/popular-banner.png"
+              alt="Most popular pizza"
+              class="menu-banner-img"
+              width="1248"
+              height="286"
+            />
+            <h3 class="menu-banner-title">MOST POPULAR PIZZA</h3>
+          </div>
+
+          <ul class="menu-grid">
+            <li class="pizza-card">
+              <img
+                src="./images/pizza-argentina.png"
+                alt="Argentina pizza"
+                class="pizza-img"
+                width="159"
+                height="157"
+              />
+              <h3 class="pizza-title">Argentina</h3>
+              <p class="pizza-desc">
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <div class="pizza-sizes">
+                <button type="button" class="pizza-size-btn">22</button>
+                <button
+                  type="button"
+                  class="pizza-size-btn pizza-size-btn-active"
+                >
+                  28
+                </button>
+                <button type="button" class="pizza-size-btn">33</button>
+              </div>
+              <button type="button" class="pizza-ingredients-btn">
+                <span class="pizza-ingredients-text">+ Ingridients</span>
+              </button>
+              <div class="pizza-buy-row">
+                <p class="pizza-price">7,35<sup>$</sup></p>
+                <div class="pizza-counter">
+                  <button
+                    type="button"
+                    class="pizza-qty-btn"
+                    aria-label="Decrease quantity"
+                  >
+                    -
+                  </button>
+                  <span class="pizza-qty-value">1</span>
+                  <button
+                    type="button"
+                    class="pizza-qty-btn pizza-qty-btn-plus"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+              <button type="button" class="pizza-order-btn">Order Now</button>
+            </li>
+
+            <li class="pizza-card">
+              <img
+                src="./images/pizza-gribnaya.png"
+                alt="Gribnaya pizza"
+                class="pizza-img"
+                width="159"
+                height="157"
+              />
+              <h3 class="pizza-title">Gribnaya</h3>
+              <p class="pizza-desc">
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <div class="pizza-sizes">
+                <button type="button" class="pizza-size-btn">22</button>
+                <button
+                  type="button"
+                  class="pizza-size-btn pizza-size-btn-active"
+                >
+                  28
+                </button>
+                <button type="button" class="pizza-size-btn">33</button>
+              </div>
+              <button type="button" class="pizza-ingredients-btn">
+                <span class="pizza-ingredients-text">+ Ingridients</span>
+              </button>
+              <div class="pizza-buy-row">
+                <p class="pizza-price">6,35<sup>$</sup></p>
+                <div class="pizza-counter">
+                  <button
+                    type="button"
+                    class="pizza-qty-btn"
+                    aria-label="Decrease quantity"
+                  >
+                    -
+                  </button>
+                  <span class="pizza-qty-value">1</span>
+                  <button
+                    type="button"
+                    class="pizza-qty-btn pizza-qty-btn-plus"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+              <button type="button" class="pizza-order-btn">Order Now</button>
+            </li>
+
+            <li class="pizza-card">
+              <img
+                src="./images/pizza-tomato.png"
+                alt="Tomato pizza"
+                class="pizza-img"
+                width="159"
+                height="157"
+              />
+              <h3 class="pizza-title">Tomato</h3>
+              <p class="pizza-desc">
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <div class="pizza-sizes">
+                <button type="button" class="pizza-size-btn">22</button>
+                <button
+                  type="button"
+                  class="pizza-size-btn pizza-size-btn-active"
+                >
+                  28
+                </button>
+                <button type="button" class="pizza-size-btn">33</button>
+              </div>
+              <button type="button" class="pizza-ingredients-btn">
+                <span class="pizza-ingredients-text">+ Ingridients</span>
+              </button>
+              <div class="pizza-buy-row">
+                <p class="pizza-price">7,35<sup>$</sup></p>
+                <div class="pizza-counter">
+                  <button
+                    type="button"
+                    class="pizza-qty-btn"
+                    aria-label="Decrease quantity"
+                  >
+                    -
+                  </button>
+                  <span class="pizza-qty-value">1</span>
+                  <button
+                    type="button"
+                    class="pizza-qty-btn pizza-qty-btn-plus"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+              <button type="button" class="pizza-order-btn">Order Now</button>
+            </li>
+
+            <li class="pizza-card">
+              <img
+                src="./images/pizza-italian-x2.png"
+                alt="Italian x2 pizza"
+                class="pizza-img"
+                width="159"
+                height="157"
+              />
+              <h3 class="pizza-title">Italian x2</h3>
+              <p class="pizza-desc">
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <div class="pizza-sizes">
+                <button type="button" class="pizza-size-btn">22</button>
+                <button
+                  type="button"
+                  class="pizza-size-btn pizza-size-btn-active"
+                >
+                  28
+                </button>
+                <button type="button" class="pizza-size-btn">33</button>
+              </div>
+              <button type="button" class="pizza-ingredients-btn">
+                <span class="pizza-ingredients-text">+ Ingridients</span>
+              </button>
+              <div class="pizza-buy-row">
+                <p class="pizza-price">8,35<sup>$</sup></p>
+                <div class="pizza-counter">
+                  <button
+                    type="button"
+                    class="pizza-qty-btn"
+                    aria-label="Decrease quantity"
+                  >
+                    -
+                  </button>
+                  <span class="pizza-qty-value">1</span>
+                  <button
+                    type="button"
+                    class="pizza-qty-btn pizza-qty-btn-plus"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+              <button type="button" class="pizza-order-btn">Order Now</button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="events" id="events">
+        <div class="container events-container">
+          <div class="events-row events-row-top">
+            <article class="event-card event-card-cooking">
+              <img
+                src="./images/event-cooking.png"
+                alt="How we cooking"
+                class="event-card-img"
+                width="367"
+                height="260"
+              />
+              <h3 class="event-card-title">HOW WE<br />COOKING</h3>
+              <a href="#events" class="event-card-btn">More</a>
+            </article>
+
+            <article class="event-card event-card-blog">
+              <img
+                src="./images/event-blog.png"
+                alt="Our blog"
+                class="event-card-img"
+                width="396"
+                height="260"
+              />
+              <h3 class="event-card-title">OUR BLOG</h3>
+              <a href="#events" class="event-card-btn">More</a>
+            </article>
+
+            <div class="events-header">
+              <h2 class="events-title">Events</h2>
+              <p class="events-desc">
+                There are regular events in our pizzeria that will allow you to
+                eat delicious food for a lower price!
+              </p>
+            </div>
+          </div>
+
+          <div class="events-row events-row-middle">
+            <article class="event-card event-card-wide">
+              <img
+                src="./images/event-two-pizza.png"
+                alt="Two pizza for 1 price"
+                class="event-card-img"
+                width="615"
+                height="260"
+              />
+              <h3 class="event-card-title">TWO PIZZA<br />FOR 1 PRICE</h3>
+              <a href="#events" class="event-card-btn">More</a>
+            </article>
+
+            <article class="event-card event-card-wide">
+              <img
+                src="./images/event-kitchen.png"
+                alt="Kitchen tour"
+                class="event-card-img"
+                width="615"
+                height="260"
+              />
+              <h3 class="event-card-title">KITCHEN<br />TOUR</h3>
+              <a href="#events" class="event-card-btn">More</a>
+            </article>
+          </div>
+
+          <div class="events-row events-row-bottom">
+            <article class="event-card event-card-third">
+              <img
+                src="./images/event-coffee.png"
+                alt="Free coffee for 3 pizza"
+                class="event-card-img"
+                width="401"
+                height="260"
+              />
+              <h3 class="event-card-title">FREE COFFEE<br />FOR 3 PIZZA</h3>
+              <a href="#events" class="event-card-btn">More</a>
+            </article>
+
+            <article class="event-card event-card-third">
+              <img
+                src="./images/event-instagram.png"
+                alt="Our Instagram"
+                class="event-card-img"
+                width="401"
+                height="260"
+              />
+              <h3 class="event-card-title">OUR<br />INSTAGRAM</h3>
+              <a href="#events" class="event-card-btn">More</a>
+            </article>
+
+            <article class="event-card event-card-third">
+              <img
+                src="./images/event-choose.png"
+                alt="Where are you choose us?"
+                class="event-card-img"
+                width="401"
+                height="260"
+              />
+              <h3 class="event-card-title">
+                WHERE ARE<br />YOU CHOOSE<br />US?
+              </h3>
+              <a href="#events" class="event-card-btn">More</a>
+            </article>
+          </div>
+
+          <img
+            src="./images/egg-bacon.png"
+            alt=""
+            aria-hidden="true"
+            class="events-decor events-decor-egg"
+            width="264"
+            height="264"
+          />
+          <img
+            src="./images/burrito.png"
+            alt=""
+            aria-hidden="true"
+            class="events-decor events-decor-burrito"
+            width="302"
+            height="319"
+          />
+          <img
+            src="./images/coffee-cup.png"
+            alt=""
+            aria-hidden="true"
+            class="events-decor events-decor-coffee"
+            width="213"
+            height="213"
+          />
+        </div>
+      </section>
+      <section class="about" id="about">
+        <div class="container about-container">
+          <div class="about-content">
+            <h2 class="about-title">About us</h2>
+            <p class="about-text">
+              In just a couple of years, we have opened 6 outlets in different
+              cities: Kazan, Chelyabinsk, Ufa, Samara, Izhevsk, and in the
+              future we plan to develop the network in other major cities of
+              Russia.
+            </p>
+            <img
+              src="./images/about-pizzas-row.png"
+              alt="Assorted pizzas"
+              class="about-pizzas-row"
+              width="490"
+              height="189"
+            />
+            <p class="about-text about-text-bottom">
+              The kitchen of each point is at least: 400-500 sq. m. meters,
+              hundreds of employees, smoothly performing work in order to
+              receive / prepare / form / deliver customer orders on time.
+            </p>
+          </div>
+
+          <img
+            src="./images/about-pizza.png"
+            alt="Pepperoni pizza with mushrooms"
+            class="about-photo"
+            width="541"
+            height="567"
+          />
+
+          <img
+            src="./images/about-arrow.svg"
+            alt=""
+            aria-hidden="true"
+            class="about-arrow"
+          />
+          <img
+            src="./images/about-pizza-slice.png"
+            alt=""
+            aria-hidden="true"
+            class="about-decor about-decor-pizza"
+            width="253"
+            height="253"
+          />
+          <img
+            src="./images/about-fries.png"
+            alt=""
+            aria-hidden="true"
+            class="about-decor about-decor-fries"
+            width="253"
+            height="262"
+          />
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-top">
+          <a href="./index.html" class="footer-logo">pizzashop</a>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <div class="footer-col">
+              <h3 class="footer-col-title">Home</h3>
+              <ul class="footer-list">
+                <li><a href="#menu" class="footer-link">To Order</a></li>
+                <li><a href="#about" class="footer-link">About us</a></li>
+                <li><a href="#events" class="footer-link">Events</a></li>
+                <li><a href="#menu" class="footer-link">Menu</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h3 class="footer-col-title">Events</h3>
+              <ul class="footer-list">
+                <li>
+                  <a href="#events" class="footer-link"
+                    >3 Pizza 1 Free Coffee</a
+                  >
+                </li>
+                <li>
+                  <a href="#events" class="footer-link">2 Pizza for 1 Price</a>
+                </li>
+                <li><a href="#events" class="footer-link">Kitchen Tour</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h3 class="footer-col-title">Menu</h3>
+              <ul class="footer-list">
+                <li><a href="#menu" class="footer-link">Show All</a></li>
+                <li><a href="#menu" class="footer-link">Seaproducts</a></li>
+                <li><a href="#menu" class="footer-link">Vegan</a></li>
+                <li><a href="#menu" class="footer-link">Meat</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h3 class="footer-col-title">About Us</h3>
+              <ul class="footer-list">
+                <li><a href="#about" class="footer-link">Our History</a></li>
+                <li><a href="#about" class="footer-link">Why We?</a></li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <a href="tel:+380681234567" class="footer-phone">+38(068)123-45-67</a>
+
+          <svg
+            aria-hidden="true"
+            width="0"
+            height="0"
+            style="position: absolute"
+          >
+            <defs>
+              <linearGradient
+                id="footer-social-gradient"
+                x1="100%"
+                y1="15%"
+                x2="0%"
+                y2="0%"
+              >
+                <stop offset="0%" stop-color="#FF612E" />
+                <stop offset="100%" stop-color="#FFA32B" />
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <ul class="footer-socials">
+            <li>
+              <a
+                href="https://instagram.com"
+                class="footer-social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <svg
+                  class="footer-social-icon"
+                  width="27"
+                  height="27"
+                  aria-hidden="true"
+                >
+                  <use href="./sprites/sprite.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://twitter.com"
+                class="footer-social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter"
+              >
+                <svg
+                  class="footer-social-icon footer-social-icon-twitter"
+                  width="32"
+                  height="32"
+                  aria-hidden="true"
+                >
+                  <use href="./sprites/sprite.svg#icon-twitter"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://facebook.com"
+                class="footer-social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <svg
+                  class="footer-social-icon"
+                  width="27"
+                  height="27"
+                  aria-hidden="true"
+                >
+                  <use href="./sprites/sprite.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
